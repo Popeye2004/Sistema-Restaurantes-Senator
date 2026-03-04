@@ -1,0 +1,14 @@
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\bin\Debug\net9.0\MiCli.exe
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\bin\Debug\net9.0\MiCli.deps.json
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\bin\Debug\net9.0\MiCli.runtimeconfig.json
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\bin\Debug\net9.0\MiCli.dll
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\bin\Debug\net9.0\MiCli.pdb
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\obj\Debug\net9.0\MiCli.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\obj\Debug\net9.0\MiCli.AssemblyInfoInputs.cache
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\obj\Debug\net9.0\MiCli.AssemblyInfo.cs
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\obj\Debug\net9.0\MiCli.csproj.CoreCompileInputs.cache
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\obj\Debug\net9.0\MiCli.dll
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\obj\Debug\net9.0\refint\MiCli.dll
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\obj\Debug\net9.0\MiCli.pdb
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\obj\Debug\net9.0\MiCli.genruntimeconfig.cache
+c:\Users\enman\Downloads\Sistema Restaurantes Senator\MiCli\obj\Debug\net9.0\ref\MiCli.dll
